@@ -1,0 +1,6 @@
+url: https://github.com/RainingLight/dsh-message-recall
+name: RainingLight/dsh-message-recall
+category: session
+description:
+  en: 'Temporary DSH 0.4.x compatibility adaptation of kyle123740/dsh-message-recall: Edit, Recall, Reroll, Delete, and Trim actions beneath every message. AI-generated and not human-verified; intended as a stopgap until upstream supports DSH 0.4.x. The upstream catalog entry warns that the plugin HTTP routes lack a DSH access check; this adaptation did not change or audit them.'
+  zh: 'kyle123740/dsh-message-recall 的临时 DSH 0.4.x 适配版本：保留每条消息下方的编辑 / 撤回 / 重roll / 删除 / 删此后。代码由 AI 生成，未经人工验证，仅作为上游支持 DSH 0.4.x 前的临时过渡；上游目录条目提示其 HTTP 路由缺少 DSH 访问检查，本适配未修改或审计这部分代码。'
